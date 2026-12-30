@@ -1,0 +1,2 @@
+model,images,drones_in_labels,found (TP),false alarms (FP),missed (FN),precision,recall,F1,empty imgs w/ false alarm,ms/img
+tuzel,691,691,109,236,582,0.316,0.158,0.21,0/0,270.1
